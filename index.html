@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homy — Find Your Dream Home</title>
+  <meta name="description" content="Placeholder meta description — book an appointment to find your dream home." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">Homy</span>
+      </a>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Primary">
+        <a href="#homes">Homes</a>
+        <a href="#process">Process</a>
+        <a href="#lifestyle">Lifestyle</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#book" class="btn btn--dark nav__cta">Book an Appointment</a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero__top">
+      <div class="hero__bg" aria-hidden="true">
+        <video
+          class="hero__video"
+          src="videos/hero.mp4"
+          poster="images/hero.jpg"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        ></video>
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <span class="pill pill--ghost">Placeholder badge · New listings</span>
+        <h1 class="hero__title">Find Your Dream Home</h1>
+        <p class="hero__sub">
+          Placeholder subheading text goes here. Replace this line with a short,
+          compelling sentence about helping buyers book a viewing.
+        </p>
+        <div class="hero__actions">
+          <a href="#book" class="btn btn--dark">Book an Appointment</a>
+          <a href="#homes" class="btn btn--ghost">Explore Homes</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero__media">
+      <div class="ph ph--hero">
+        <img src="images/hero.jpg" alt="Modern luxury home illuminated at dusk" loading="lazy" />
+      </div>
+
+      <div class="hero__clouds" id="heroClouds" aria-hidden="true">
+        <span class="cloud cloud--1"></span>
+        <span class="cloud cloud--2"></span>
+        <span class="cloud cloud--3"></span>
+        <span class="cloud cloud--4"></span>
+        <span class="cloud cloud--5"></span>
+        <span class="cloud cloud--6"></span>
+        <span class="cloud cloud--7"></span>
+        <div class="hero__cloudbase"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="section stats">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Real insights behind every property decision</h2>
+        <p class="section__lead">
+          Placeholder paragraph. Add a short supporting statement describing the
+          data and expertise behind every recommendation.
+        </p>
+      </div>
+
+      <div class="stats__grid">
+        <div class="ph ph--card stats__media">
+          <img src="images/stats-1.jpg" alt="Luxury residential property" loading="lazy" />
+        </div>
+
+        <div class="stats__numbers">
+          <div class="stat">
+            <span class="stat__num">$1.2bn</span>
+            <span class="stat__label">Placeholder label</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">500+</span>
+            <span class="stat__label">Placeholder label</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">92%</span>
+            <span class="stat__label">Placeholder label</span>
+          </div>
+        </div>
+
+        <div class="ph ph--card stats__media">
+          <img src="images/stats-2.jpg" alt="Elegant interior living space" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATEMENT ===================== -->
+  <section class="section statement">
+    <div class="container">
+      <h2 class="statement__text">
+        Focused on <em>discovery</em>, built for real choices.
+        <span class="statement__muted">We place every detail in your hands — placeholder copy to be replaced.</span>
+      </h2>
+    </div>
+  </section>
+
+  <!-- ===================== SELECTED HOMES ===================== -->
+  <section class="section homes" id="homes">
+    <div class="container">
+      <div class="section__head section__head--split">
+        <h2 class="section__title">Explore our selected homes for modern living</h2>
+        <p class="section__lead">
+          Placeholder paragraph describing the curated collection of properties.
+        </p>
+      </div>
+
+      <div class="homes__list">
+        <article class="home-card">
+          <div class="ph ph--wide">
+            <img src="images/home-condo.jpg" alt="Sky High Condo tower" loading="lazy" />
+          </div>
+          <div class="home-card__bar">
+            <span class="home-card__name">Sky High Condo</span>
+            <span class="home-card__meta">Placeholder · location</span>
+          </div>
+        </article>
+
+        <article class="home-card">
+          <div class="ph ph--wide">
+            <img src="images/home-loft.jpg" alt="Downtown Loft building" loading="lazy" />
+          </div>
+          <div class="home-card__bar">
+            <span class="home-card__name">Downtown Loft</span>
+            <span class="home-card__meta">Placeholder · location</span>
+          </div>
+        </article>
+
+        <article class="home-card">
+          <div class="ph ph--wide">
+            <img src="images/home-villa.jpg" alt="Emerald Bay Villa" loading="lazy" />
+          </div>
+          <div class="home-card__bar">
+            <span class="home-card__name">Emerald Bay Villa</span>
+            <span class="home-card__meta">Placeholder · location</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Everything you need for your home</h2>
+      </div>
+
+      <div class="process__grid">
+        <article class="step step--feature">
+          <div class="ph ph--card step__media"><img src="images/process.jpg" alt="Interior detail" loading="lazy" /></div>
+          <span class="step__num">.01</span>
+          <h3 class="step__title">Placeholder step one</h3>
+          <p class="step__text">Short placeholder description of the first step in the journey.</p>
+        </article>
+
+        <article class="step">
+          <span class="step__num">.02</span>
+          <h3 class="step__title">Placeholder step two</h3>
+          <p class="step__text">Short placeholder description of the second step in the journey.</p>
+        </article>
+
+        <article class="step">
+          <span class="step__num">.03</span>
+          <h3 class="step__title">Placeholder step three</h3>
+          <p class="step__text">Short placeholder description of the third step in the journey.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIFESTYLE ===================== -->
+  <section class="section lifestyle" id="lifestyle">
+    <div class="container">
+      <div class="section__head section__head--split">
+        <h2 class="section__title">Discover homes that fit your lifestyle</h2>
+        <p class="section__lead">Placeholder paragraph about matching homes to the way you live.</p>
+      </div>
+
+      <div class="lifestyle__thumbs">
+        <div class="ph ph--thumb"><img src="images/thumb-1.jpg" alt="Property exterior" loading="lazy" /></div>
+        <div class="ph ph--thumb"><img src="images/thumb-2.jpg" alt="Property exterior" loading="lazy" /></div>
+        <div class="ph ph--thumb"><img src="images/thumb-3.jpg" alt="Interior space" loading="lazy" /></div>
+        <div class="ph ph--thumb"><img src="images/thumb-4.jpg" alt="Interior space" loading="lazy" /></div>
+      </div>
+
+      <div class="lifestyle__feature">
+        <article class="price-card">
+          <div class="ph ph--wide"><img src="images/price-1.jpg" alt="Property for rent" loading="lazy" /></div>
+          <div class="price-card__overlay">
+            <span class="price-card__price">$8,960<small>/mo</small></span>
+            <span class="price-card__meta">Placeholder · 3 bed · 2 bath</span>
+          </div>
+        </article>
+
+        <article class="price-card">
+          <div class="ph ph--wide"><img src="images/price-2.jpg" alt="Property for rent" loading="lazy" /></div>
+          <div class="price-card__overlay">
+            <span class="price-card__price">$24,500<small>/mo</small></span>
+            <span class="price-card__meta">Placeholder · 4 bed · 3 bath</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MODERN HOMES BANNER ===================== -->
+  <section class="section modern">
+    <div class="container modern__inner">
+      <h2 class="section__title modern__title">Modern homes,<br />designed to live better</h2>
+      <p class="section__lead">Placeholder paragraph supporting the modern living statement.</p>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Explore Homes • Live Better • Modern Spaces • Book a Viewing •&nbsp;</span>
+      <span>Explore Homes • Live Better • Modern Spaces • Book a Viewing •&nbsp;</span>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section__head section__head--split">
+        <h2 class="section__title">What people say about their home search</h2>
+        <p class="section__lead">Placeholder paragraph introducing customer stories.</p>
+      </div>
+
+      <div class="testimonials__grid">
+        <blockquote class="quote">
+          <p>“Placeholder testimonial quote. Replace with a real customer story about booking a viewing and finding their home.”</p>
+          <footer>
+            <span class="ph ph--avatar"><img src="images/avatar-1.jpg" alt="Customer portrait" loading="lazy" /></span>
+            <span class="quote__who"><strong>Placeholder Name</strong><small>Placeholder role</small></span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="quote">
+          <p>“Placeholder testimonial quote. Replace with a real customer story about the appointment experience.”</p>
+          <footer>
+            <span class="ph ph--avatar"><img src="images/avatar-2.jpg" alt="Customer portrait" loading="lazy" /></span>
+            <span class="quote__who"><strong>Placeholder Name</strong><small>Placeholder role</small></span>
+          </footer>
+        </blockquote>
+
+        <div class="ph ph--card testimonials__media"><img src="images/testimonial.jpg" alt="Featured interior" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Things You Should Know</h2>
+      </div>
+
+      <div class="accordion">
+        <details class="accordion__item" open>
+          <summary>Placeholder question one?</summary>
+          <div class="accordion__body"><p>Placeholder answer text. Replace with the real answer later.</p></div>
+        </details>
+        <details class="accordion__item">
+          <summary>Placeholder question two?</summary>
+          <div class="accordion__body"><p>Placeholder answer text. Replace with the real answer later.</p></div>
+        </details>
+        <details class="accordion__item">
+          <summary>Placeholder question three?</summary>
+          <div class="accordion__body"><p>Placeholder answer text. Replace with the real answer later.</p></div>
+        </details>
+        <details class="accordion__item">
+          <summary>Placeholder question four?</summary>
+          <div class="accordion__body"><p>Placeholder answer text. Replace with the real answer later.</p></div>
+        </details>
+        <details class="accordion__item">
+          <summary>Placeholder question five?</summary>
+          <div class="accordion__body"><p>Placeholder answer text. Replace with the real answer later.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA / BOOKING ===================== -->
+  <section class="cta" id="book">
+    <div class="container cta__inner">
+      <h2 class="cta__title">Discover homes designed for your lifestyle</h2>
+      <p class="cta__sub">Placeholder line inviting visitors to book an appointment with the team.</p>
+
+      <form class="booking" id="bookingForm" novalidate>
+        <div class="booking__row">
+          <label class="field">
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Placeholder name" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="placeholder@email.com" required />
+          </label>
+        </div>
+        <div class="booking__row">
+          <label class="field">
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="Placeholder phone" />
+          </label>
+          <label class="field">
+            <span>Preferred date</span>
+            <input type="date" name="date" />
+          </label>
+        </div>
+        <button type="submit" class="btn btn--light booking__submit">Book an Appointment</button>
+        <p class="booking__note" id="bookingNote" role="status"></p>
+      </form>
+    </div>
+
+    <div class="cta__wordmark" aria-hidden="true">HOMY</div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">Homy</span>
+        </a>
+        <p class="footer__blurb">Placeholder footer description. Replace with a short company line.</p>
+      </div>
+
+      <nav class="footer__cols" aria-label="Footer">
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <a href="#homes">Homes</a>
+          <a href="#process">Process</a>
+          <a href="#lifestyle">Lifestyle</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#">Placeholder</a>
+          <a href="#">Placeholder</a>
+          <a href="#">Placeholder</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="#book">Book an Appointment</a>
+          <a href="#">placeholder@email.com</a>
+          <a href="#">Placeholder phone</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Homy. Placeholder rights reserved.</span>
+      <div class="footer__social">
+        <a href="#" aria-label="Social link">In</a>
+        <a href="#" aria-label="Social link">X</a>
+        <a href="#" aria-label="Social link">Ig</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
